@@ -28,7 +28,8 @@ cd nyayavani
 # Start container (builds and maps port 3000:3000)
 docker compose up
 ```
-Open **[http://localhost:3000](http://localhost:3000)** in your browser. The app will immediately display the full interactive cockpit!
+Open **[http://localhost:3000]
+(http://localhost:3000)** in your browser. The app will immediately display the full interactive cockpit!
 
 ---
 
@@ -120,4 +121,4 @@ flowchart TD
 ---
 
 ## 📜 License
-MIT License · Built with pride for Bharat · Scaler × Wispr Flow Hackathon 2026.
+MIT License · Built with pride for Bharat ·
