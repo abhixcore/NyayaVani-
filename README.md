@@ -1,6 +1,5 @@
 # NyayaVani (न्यायवाणी) — Voice-Native Trust Protocol for Bharat
 
-> **Submission for Scaler × Wispr Flow Hackathon 2026 ("India Runs on Voice") — Round 2: The Build**  
 > **Track:** Civic Trust, Informal Workforce & Vernacular Economic Empowerment  
 > **Live Port:** `http://localhost:3000` (Dockerized) · **Zero-Key Mode Active**
 
