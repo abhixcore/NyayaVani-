@@ -99,7 +99,7 @@ flowchart TD
 | **1. Codebase on GitHub** | Public repo, `docker-compose.yml`, port 3000, 300+ lines custom code, zero keys needed | ✅ Completed | Root directory (`Dockerfile`, `docker-compose.yml`, `src/`) |
 | **2. Demo Video** | 3 minutes or less, public/unlisted YouTube video | ✅ Script Ready | [`DEMO_VIDEO_SCRIPT.md`](DEMO_VIDEO_SCRIPT.md) |
 | **3. Pitch Deck (PDF)** | Text-focused PDF covering problem, TAM, dependencies, launch plan | ✅ PDF Tool Ready | [`PITCH_DECK.md`](PITCH_DECK.md) & [`PITCH_DECK.html`](PITCH_DECK.html) |
-| **4. Live Link** | Working web URL (Optional Bonus) | 🌐 Ready to Deploy | Instructions below |
+
 
 ---
 
