@@ -23,7 +23,7 @@ As required by the Round 2 specifications, NyayaVani can be launched with **a si
 ### Option 1: Run with Docker Compose (Recommended for Evaluators)
 ```bash
 # Clone and enter the repository
-git clone <your-repo-url>
+git clone https://github.com/abhixcore/NyayaVani-
 cd nyayavani
 
 # Start container (builds and maps port 3000:3000)
